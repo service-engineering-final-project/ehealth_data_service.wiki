@@ -1,0 +1,1 @@
+**eHealth data service** is a local database service that provides a SOAP interface.
